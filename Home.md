@@ -22,6 +22,9 @@ So, time to make a change. That's why I'm making efforts here.
 - [Add support for new ROM type](https://github.com/Tasssadar/multirom/wiki/Add-support-for-new-ROM-type)
 - [Porting MultiROM](https://github.com/Tasssadar/multirom/wiki/Porting-MultiROM)
 
+<p> To make MultiROM work properly, these additial feature should not be ignored. Here are my own Wiki:
+- TODO: Writing more pages!
+
 ### NOTICE
 - Please clone multirom.git from my repo: https://github.com/AnClark/multirom.git
 
