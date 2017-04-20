@@ -5,7 +5,7 @@
 ####     ______
 
 ### MR_USE_KEYMASTER
-This value determines the usage of Keymaster, an ENTRY for decryption in many devices especially Qualcomm's. 
+This option determines the usage of Keymaster, an ENTRY for decryption in many devices especially Qualcomm's. 
 
 If set true, Keymaster will be applied to MultiROM, and libcryptfslollipop (the encryption module which **trampoline_encmnt** uses to decrypt your data partition) will call it when attempt to decrypt.
 
@@ -30,3 +30,17 @@ You can find it in your device's library dir(s), and usually it is in one of tho
 - /vendor/lib/hw
 
 If you found it, just export it to your device configuration folder, and specify this MultiROM option.
+
+####    _______
+
+### MR_USE_QCOM_SPECIFIED_FSTAB
+This option tells if MR_FSTAB is a Qualcomm's vendor fstab or not. If true, it probes that the fstab file you specified in MR_FSTAB is a Qualcomm fstab.
+
+Qualcomm devices' fstab are written in it's own format, especially those devices with encryption support. Trampoline should better read it instead of normal fstab file (e.g. recovery.fstab), or it will be unable to find data partitions.
+
+Before applying this option, you'd better pull the fstab file (e.g. fstab.qcom) from your device root folder, then configure MR_FSTAB. Of course, you can also write your own fstab refer to Qualcomm's comment in fstab.qcom.
+
+####    _______
+
+### MR_FSTAB_FOR_EXTRACTING_BOOTDEV
+
