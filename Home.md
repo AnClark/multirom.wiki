@@ -4,7 +4,7 @@ Firstly, **thanks to Tassadar**. Without his sincerely efforts, everyone could n
 
 NOTICE, **This is a sub distribution of Tassadar MultiROM**, aka, an improved modified branch of Tassadar's original version. Also, this is a sub-sub-branch of Tassadar's, as this branch was also forked and improved for the port of Xiaomi Mi Max (hydrogen).
 
-## Why I'm working with this modification?
+## Why I'm working with this modification
 <p> Actually, Tassadar's MultiROM is still under construction, with the following problems: 
 
 - Only supports several devices OFFICIALLY like Nexus. 
