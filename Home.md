@@ -4,7 +4,7 @@ Firstly, **thanks to Tassadar**. Without his sincerely efforts, everyone could n
 
 NOTICE, **This is a sub distribution of Tassadar MultiROM**, aka, an improved modified branch of Tassadar's original version. Also, this is a sub-sub-branch of Tassadar's, as this branch was also forked and improved for the port of Xiaomi Mi Max (hydrogen).
 
-## Why I'm working with this modification
+## Why am I working with this modification?
 <p> Actually, Tassadar's MultiROM is still under construction, with the following problems: 
 
 - Only supports several devices OFFICIALLY like Nexus. 
@@ -14,6 +14,18 @@ NOTICE, **This is a sub distribution of Tassadar MultiROM**, aka, an improved mo
 Luckily, amount of developers loves MultiROM. By now, more and more devices can run MultiROM well, including Mi Max, the model I'm work with. (Thanks to JackEagles with his friends!) **But they asked for an unencrypted phone.** 
 
 So, time to make a change. That's why I'm making efforts here.
+
+## How to port/compile?
+<p> Porting or compiling methods are as same as official. You can refer to Tassadar's official Wiki for help:
+
+- [Introductions](https://github.com/Tasssadar/multirom/wiki/Introduction)
+- [Add support for new ROM type](https://github.com/Tasssadar/multirom/wiki/Add-support-for-new-ROM-type)
+- [Porting MultiROM](https://github.com/Tasssadar/multirom/wiki/Porting-MultiROM)
+ - **NOTICE:** Please clone multirom.git from my repo: https://github.com/AnClark/multirom.git
+
+## WARNINGS
+<p> Porting MultiROM is not an easy job. It requires that you spend a lot of energy for debugging. So please be patient.
+<p> Also, don't forget to backup from time to time.
 
 
 
