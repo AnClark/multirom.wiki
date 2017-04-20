@@ -22,7 +22,7 @@ Specifics path to Keymaster module. **You MUST specify it if MR_USE_KEYMASTER = 
 
 For example, if it returns "msm8952", then usually the library filename is keymaster.msm8952.so.
 
-You can find it in your device's library dir(s), and usually it is there:
+You can find it in your device's library dir(s), and usually it is in one of those folders:
 
 - /system/lib64/hw
 - /system/lib/hw
