@@ -16,12 +16,15 @@ Luckily, amount of developers loves MultiROM. By now, more and more devices can 
 So, time to make a change. That's why I'm making efforts here.
 
 ## How to port/compile?
+
+### Official guides
 <p> Porting or compiling methods are as same as official. You can refer to Tassadar's official Wiki for help:
 
 - [Introductions](https://github.com/Tasssadar/multirom/wiki/Introduction)
 - [Add support for new ROM type](https://github.com/Tasssadar/multirom/wiki/Add-support-for-new-ROM-type)
 - [Porting MultiROM](https://github.com/Tasssadar/multirom/wiki/Porting-MultiROM)
 
+### My additions --- DO NOT IGNORE!
 <p> To make MultiROM work properly, these additial feature should not be ignored. Here are my own Wiki:
 - TODO: Writing more pages!
 
