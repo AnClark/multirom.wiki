@@ -47,4 +47,4 @@ If MR_USE_QCOM_SPECIFIED_FSTAB = true, you MUST specify this option.
 
 Specifies path to another fstab file, which is used to extract BOOTDEV info (aka., the dev path to your boot partition). **Notice, this file should be written in normal grammar like recovery.fstab,** because currently, MultiROM's automatic script still cannot parse fstabs written in Qualcomm's format.
 
-**Bootdev info is necessary in MultiROM's install.**
+**Bootdev info is necessary in MultiROM's installation.**
