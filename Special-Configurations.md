@@ -1,7 +1,7 @@
 ## Notice the following Special Configurations
 <p>Compared with Tassadar's, my distribution has added some specified options. Please read them carefully.
 
-#### _**They are all defined in BoardConfig.mk of your device configuration file.**_     
+#### _**They are all defined in BoardConfig.mk, the core of your device configuration file.**_     
 ####     ______
 
 ### MR_USE_KEYMASTER
