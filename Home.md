@@ -1,6 +1,6 @@
 # Welcome to AnClark's MultiROM distribution!
 ## Introduction
-Firstly, **thanks to Tassadar**. Without his sincerely efforts, everyone could not make Android phones so smarter and more flexible like PC.
+Firstly, **thanks to Tassadar**. Without his sincere efforts, everyone could not make Android phones so smarter and more flexible like PC.
 
 NOTICE, **This is a sub distribution of Tassadar MultiROM**, aka, an improved modified branch of Tassadar's original version. Also, this is a sub-sub-branch of Tassadar's, as this branch was also forked and improved for the port of Xiaomi Mi Max (hydrogen).
 
