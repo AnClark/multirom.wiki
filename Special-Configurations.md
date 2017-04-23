@@ -55,3 +55,14 @@ Specifies path to another fstab file, which is used to extract BOOTDEV info (aka
 Cryptfs is the main decryption module which trampoline_encmnt invokes, so its debug info is important for checking if encryption support works well, and finding out problems. 
 
 If this option sets true, cryptfs's debug info will be printed in _**trampoline_encmnt's kernel log**_. You can just use _**dmesg**_ to check it out. For better debugging experience, we recommend to turn it on.
+
+
+####   ________
+
+### MR_DEBUG_KEEP_KEYMASTER_DEFAULT
+
+#### NOTICE! This option is for debug purpose only: Testing trampoline_encmnt in booted Android environment. 
+
+`If set true, those automatically-copied keystore modules (keystore.default.so from /mrom_enc to /system/lib(64)/hw) will be kept in /system/lib(64)/hw, not being removed. So you can manually test trampoline_encmnt in your Android terminal directedly without manually copy the keystore lib all the time.`
+
+`Don't worry. This feature won't affect system's true keystore modules (keystore.{platform name}.so), as they are named after platform name, and formal system can only recognize them.`
