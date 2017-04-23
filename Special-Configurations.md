@@ -54,4 +54,4 @@ Specifies path to another fstab file, which is used to extract BOOTDEV info (aka
 ### MR_SHOW_CRYPTFS_LOG_TO_KMSG
 Cryptfs is the main decryption module which trampoline_encmnt invokes, so its debug info is important for checking if encryption support works well, and finding out problems. 
 
-If this option sets true, cryptfs's debug info will be printed in _*trampoline_encmnt's kernel log*_. You can just use _*dmesg*_ to check it out. For better debugging experience, we recommend to turn it on.
+If this option sets true, cryptfs's debug info will be printed in _**trampoline_encmnt's kernel log**_. You can just use _**dmesg**_ to check it out. For better debugging experience, we recommend to turn it on.
