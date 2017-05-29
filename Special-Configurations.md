@@ -61,7 +61,7 @@ If this option sets true, cryptfs's debug info will be printed in _**trampoline_
 
 ### MR_DEBUG_KEEP_KEYMASTER_DEFAULT
 
-#### NOTICE! This option is for debug purpose only: Testing trampoline_encmnt in booted Android environment. 
+#### NOTICE! This option is for debug purpose only --- To test trampoline_encmnt in booted Android environment. 
 
 `If set true, those automatically-copied keystore modules (keystore.default.so from /mrom_enc to /system/lib(64)/hw) will be kept in /system/lib(64)/hw, not being removed. So you can manually test trampoline_encmnt in your Android terminal directedly without manually copy the keystore lib all the time.`
 
