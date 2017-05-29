@@ -63,6 +63,6 @@ If this option sets true, cryptfs's debug info will be printed in _**trampoline_
 
 #### NOTICE! This option is for debug purpose only --- To test trampoline_encmnt in booted Android environment. 
 
-`If set true, those automatically-copied keystore modules (keystore.default.so from /mrom_enc to /system/lib(64)/hw) will be kept in /system/lib(64)/hw, not being removed. So you can manually test trampoline_encmnt in your Android terminal directedly without manually copy the keystore lib all the time.`
+If set true, those automatically-copied keystore modules (keystore.default.so from /mrom_enc to /system/lib(64)/hw) will be kept in /system/lib(64)/hw, not being removed. So you can manually test trampoline_encmnt in your Android terminal directedly without manually copy the keystore lib all the time.
 
-`Don't worry. This feature won't affect system's true keystore modules (keystore.{platform name}.so), as they are named after platform name, and formal system can only recognize them.`
+Don't worry. This feature won't affect system's true keystore modules (keystore.{platform name}.so), as they are named after platform name, and formal system can only recognize them.
