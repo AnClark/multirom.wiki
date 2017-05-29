@@ -38,7 +38,7 @@ This option tells if MR_FSTAB is a Qualcomm's vendor fstab or not. If true, it p
 
 Qualcomm devices' fstab are written in it's own format, especially those devices with encryption support. Trampoline should better read it instead of normal fstab file (e.g. recovery.fstab), or it will be unable to find data partitions.
 
-Before applying this option, you'd better pull the fstab file (e.g. fstab.qcom) from your device root folder, then configure MR_FSTAB. Of course, you can also write your own fstab refer to Qualcomm's comment in fstab.qcom.
+Before applying this option, you'd better pull the fstab file (e.g. fstab.qcom) from your device's ROOTFS, then configure MR_FSTAB. Of course, you can also write your own fstab refer to Qualcomm's comment in fstab.qcom.
 
 ####    _______
 
